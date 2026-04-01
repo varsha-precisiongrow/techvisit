@@ -1,0 +1,443 @@
+[
+  {
+    "subcategory": "stand",
+    "items": [
+      {
+        "id": 1,
+        "title": "Auto-Tracking Stand Pro with DockKit",
+        "brand":"belkin",
+        "description": [
+          "5ft USB-C to USB-C cable included",
+          "Integrated with iOS",
+          "NFC tap for easy device pairing",
+          "360º face, body & movement tracking",
+          "Phone holder stays secure, even when powered off",
+          "Single button to activate and deactivate tracking"
+        ],
+        "images": "/Data/Assets/productImages/acc-1-1.jpg"
+      },
+      {
+        "id": 2,
+        "title": "3-in-1 Wireless Charging Stand with Qi2 15W",
+        "brand":"belkin",
+        "description": [
+          "Supports StandBy to style your iPhone as you’d like",
+          "40W power supply with attached USB-C cable included",
+          "Charge through your phone case — compatible with MagSafe and other cases up to 3mm",
+          "Product made from post-consumer recycled materials",
+          "Ships in 100% plastic-free packaging",
+          "A 2-year warranty gives peace of mind",
+          "Connected Equipment Warranty up to $2,500"
+        ],
+        "images": "/Data/Assets/productImages/3in1charging-wireless-stand.jpg"
+      },
+      {
+        "id": 3,
+        "title": "3-in-1 Magnetic Foldable Wireless Charger with Qi2 15W",
+        "brand":"belkin",
+        "description": [
+          "MagSafe-compatible",
+          "Wirelessly charge 3 devices at once",
+          "Folding stand design is compact and travel ready",
+          "Compatible with iPhone cases up to 3mm",
+          "Supports StandBy to style your iPhone as you’d like",
+          "36W power supply with attached USB-C cable included",
+          "A 2-year warranty gives peace of mind"
+        ],
+        "images": "/Data/Assets/productImages/3in1carger2.jpg"
+      },
+      {
+        "id": 4,
+        "title": "Magnetic Foldable Wireless Charger with Qi2 15W",
+        "brand":"belkin",
+        "description": [
+          "2-year warranty gives peace of mind ",
+          "Product made from post-consumer recycled materials",
+          "100% plastic-free packaging",
+          "Premium materials include soft touch phone pad, non-slip base and durable hinge construction ",
+          "20W power supply and USB-C cable included",
+          "Supports StandBy to style your iPhone as you’d like fast",
+          "Folding stand design is compact and travel ready "
+        ],
+        "images": "/Data/Assets/productImages/3in1charger3.jpg"
+      },
+      {
+        "id": 5,
+        "title": "2-in-1 Magnetic Charging Travel Pad with Qi2 15W",
+        "brand":"belkin",
+        "description": [
+          "Fast charge iPhone up to 15W using Qi2† and charge Apple Watch Series 7, 8, 9 and Ultra 1 and 2   ",
+          "Charge two devices at once (iPhone, Apple Watch, or AirPods) ",
+          "Enjoy new Qi2 technology and MagSafe compatibility for magnetic, adaptive charging ",
+          "Perfect for travel: foldable, compact, lightweight design",
+          "Wrapped in premium fabric material for added durability",
+          "Supports StandBy to style your iPhone as you’d like fast"
+        ],
+        "images": "/Data/Assets/productImages/2in1travelpad.jpg"
+      },
+      {
+        "id": 6,
+        "title": "3-in-1 Magnetic Wireless Charging Travel Pad with Qi2 15W",
+        "brand":"belkin",
+        "description": [
+          "Wirelessly charge 3 devices at once",
+          "Powerful magnetic connection secures iPhone to charging stand ",
+          "Charge AirPods up to 5W with Qi pad — LED light lets you know charging status ",
+          "Made with recycled plastic products",
+          "2-year warranty"
+        ],
+        "images": "/Data/Assets/productImages/3in1travelpad1.jpg"
+      },
+      {
+        "id": 7,
+        "title": "Portable USB-C Apple Watch Charger",
+        "brand":"belkin",
+        "description": [
+          "MFI certified to work safely with all Apple Watch devices ",
+          "Provides fast charging from 0-80% in 45 minutes† for Apple Watch Series 7 and later and Ultra 1 and 2 up to 5W  ",
+          "Made of eco-friendly post-consumer recycled material* and 100% plastic-free packaging  ",
+          "Made with recycled plastic products",
+          "USB-C convenience allows you to charge anywhere with most other laptops, tablets, and through the iPhone 15"
+        ],
+        "images": "/Data/Assets/productImages/applewatchcharger.jpg"
+      }
+
+    ]
+  },
+  {
+    "subcategory": "charger",
+    "items": [
+      {
+        "id": 8,
+        "title": "3 Port USB-C Charger with PPS 67W1",
+                "brand":"belkin",
+        "description": [
+          "Fast charge three devices at once",
+          "3 Port USB-C Wall Charger with PPS 67W",
+          "Charge a laptop up to 67W when using a single port",
+          "Plugs in with space-saving flat-to-wall design",
+          "Travel-friendly foldable prongs",
+          "Compatibility: Apple AirPods Pro 2nd gen"
+        ],
+        "images": "/Data/Assets/productImages/acc-2-1.jpg"
+      },
+      {
+        "id":9,
+        "title": "Compact USB-C Charger 20W",
+                "brand":"belkin",
+        "description": [
+          "Compact size with foldable prongs that make it great for travel",
+          "Up to 20W of fast charging for one device",
+          "Fast charge iPhone 16 from 0-50% in 27 minutes or Samsung S25 from 0-50% in 41 minutes",
+          "USB-C PD 3.1 certification ensures the product is safe, compliant and meets required specs",
+          "Product made with recycled plastic",
+          "100% plastic-free packaging"
+        ],
+        "images": "/Data/Assets/productImages/CompactUSB-CCharge-20W.jpg"
+      },
+      {
+        "id":10,
+        "title": "Dual USB-C Wall Charger 65W for Nintendo Switch 2",
+                "brand":"belkin",
+        "description": [
+          "Optimized for Nintendo Switch 2 to ensure charge",
+          "Take with you wherever your Nintendo Switch goes",
+          "High power, compact size, efficient charging with GaN chipset",
+          "Convenient folding prongs for easy travel",
+          "Fast charging protocols ensure safer charging",
+          "Belkin has sold over 1 Billion Products since 2000",
+          "100% plastic-free packaging"
+        ],
+        "images": "/Data/Assets/productImages/wallcharger-cb.jpg"
+      },
+      {
+        "id":11,
+        "title": "200W 4-Port USB-C GaN Charger",
+                "brand":"belkin",
+        "description": [
+          "Intelligent Power Sharing provides the most efficient fast charge for up to 4 devices at once, total 200W max output, 140W max single port output ",
+          "Designed to sit on your desk for easy port access ",
+          "Universal compatibility to safely support fast, optimal charging of most PD3.1 (EPR) / PD3.0 enabled devices ",
+          "Made of eco-friendly post-consumer recycled materials* and 100% plastic-free packaging",
+          "CEW up to $2,500*** for peace of mind"
+          
+        ],
+        "images": "/Data/Assets/productImages/GanCharger-ca1.jpg"
+      },
+      {
+        "id":12,
+        "title": "Dual USB-C Car Charger 36W",
+                "brand":"belkin",
+        "description": [
+          "Wattage 36W ",
+          "Dimensions (LxWxH) 0.98in/25mm x 2.88in/73.2mm  ",
+          "Number of USB-C Ports 2 ",
+          "Integrated/Included Cable Length Standalone",
+          "Apple Watch Series 5",
+          "Protected by a 2-year warranty and $2,500 Connected Equipment Warranty"
+          
+        ],
+        "images": "/Data/Assets/productImages/carcharger-1.jpg"
+      },
+      {
+        "id":13,
+        "title": "Store and Charge (USB Charging)",
+                "brand":"belkin",
+        "description": [
+          "Holds and charges up to 10 devices at once ",
+          "Intelligent charging provides an optimal charge based on need",
+          "Cable management system in base keeps devices neat and organized",
+          "Supports most laptops and Chromebooks up to 13 inch laptops. Also supports tablet cases up to 1.18-inches thick",
+          "Overcurrent protection  "
+          
+        ],
+        "images": "/Data/Assets/productImages/3in1travelpad1.jpg"
+      },
+      {
+        "id":14,
+        "title": "Portable USB-C Apple Watch Charger",
+                "brand":"belkin",
+        "description": [
+          "MFI certified to work safely with all Apple Watch devices ",
+          "Provides fast charging from 0-80% in 45 minutes† for Apple Watch Series 7 and later and Ultra 1 and 2 up to 5W ",
+          "Made of eco-friendly post-consumer recycled material* and 100% plastic-free packaging ",
+          "Made with recycled plastic products",
+          "USB-C convenience allows you to charge anywhere with most other laptops, tablets, and through the iPhone 15 "
+          
+        ],
+        "images": "/Data/Assets/productImages/applewatchcharger.jpg"
+      }
+
+      
+    ]
+  },
+  {
+    "subcategory": "screenProtector",
+    "items": [
+      {
+        "id": 15,
+        "title": "UltraGlass 2 Blue Light Filter Screen Protector",
+                "brand":"belkin",
+
+        "description": [
+          "Limited Lifetime Warranty",
+          "100% recycled plastic packaging",
+          "Comes with Easy-Align Tray for easy, precise, and bubble-free application",
+          "Now up to 2.7x stronger than tempered glass",
+          "Native touchscreen experience and feel",
+          "Antimicrobial coating that prevents discoloration"
+        ],
+        "images": "/Data/Assets/productImages/acc-3-1.jpg"
+      },
+      {
+        "id": 16,
+        "title": "TemperedGlass Blue Light Filter Screen Protector for Nintendo Switch 2",
+                "brand":"belkin",
+        "description": [
+          "Device Type Nintendo Switch 2",
+          "Dimensions (LxWxH) 106.7 x 194.7 mm",
+          "Limited Warranty 2-year warranty ",
+          "TemperedGlass Blue Light Filter Screen Protector",
+          "Easy Align frame for easy, precise and bubble-free application",
+          "Anti-fingerprint coating keeps screen smudge-free"
+        ],
+        "images": "/Data/Assets/productImages/mobscrn-13d.jpg"
+      },
+      {
+        "id": 17,
+        "title": " Camera Lens Protector 2-Pack for iPhone 15 Plus",
+                "brand":"belkin",
+        "description": [
+          "9H Pencil Hardness rating†",
+          "Full-coverage lens protection guards against drops and scratches from any angle ",
+          "Preserves original camera experience, no interference with flash or autofocus  ",
+          "Anti-reflective and anti-fingerprint coatings keep natural look of photos and videos "
+        ],
+        "images": "/Data/Assets/productImages/camerascreen-9c.jpg"
+      },
+      {
+        "id": 18,
+        "title": " Treated Screen Protector + Bumper for Apple Watch Ultra/Ultra 2",
+                "brand":"belkin",
+        "description": [
+          "360˚ surround protection safeguards screen and bumpers",
+          "Preserves look, feel and tactile screen experience ",
+          "Crystal-clear to view photos and videos",
+          "Designed for button and charging area accessibility",
+          "Limited Lifetime Warranty"
+        ],
+        "images": "/Data/Assets/productImages/watchscrn-51.jpg"
+      }
+    ]
+  },
+  {
+    "subcategory": "Ninetendoswitch",
+    "items": [
+      {
+        "id": 19,
+        "title": "2-in-1 Magnetic Wireless Charging Pad",
+                "brand":"belkin",
+        "description": [
+          "A 2-year warranty gives peace of mind",
+          "Product made from post-consumer recycled materials",
+          "100% plastic-free packaging",
+          "USB-C to USB-C cable included",
+          "Easy magnetic alignment with Qi2",
+          "Compact design fits in a bag to go anywhere",
+          "5W USB-C output to charge an additional device"
+        ],
+        "images": "/Data/Assets/productImages/2in1chargerpad-dd.jpg"
+      },
+      {
+        "id": 20,
+        "title": "Charging Case for Nintendo Switch 2",
+                "brand":"belkin",
+        "description": [
+          "Safely charge, store, and transport your Nintendo Switch 2",
+          "Recharges Switch 2 up to 1.5 times† with removable 10K§ power bank ",
+          "LCD screen on the power bank shows remaining battery level ",
+          "Kickstand groove allows tabletop mode play while charging in case ",
+          "Power bank with Belkin SmartProtect assures safety through rigorous testing  ",
+          "2-year warranty"
+        ],
+        "images": "/Data/Assets/productImages/magnetic1-4db.jpg"
+      },
+      {
+        "id": 21,
+        "title": "Power Bank 20K (30W) for Nintendo Switch 2",
+                "brand":"belkin",
+        "description": [
+          "100% plastic-free packaging",
+          "Charge Nintendo Switch 2 up to 3 times",
+          "Compatible with Nintendo Switch 2: Optimized for Nintendo Switch 2 to ensure charge. ",
+          "Fast Charge Nintendo Switch: Fast charge up to 30W from the integrated USB-C cable  "
+        ],
+        "images": "/Data/Assets/productImages/magnetic2-9.jpg"
+      },
+      {
+        "id": 22,
+        "title": "Travel Case for Nintendo Switch 2",
+                "brand":"belkin",
+        "description": [
+          "Safely store your Nintendo Switch 2",
+          "Game card storage flap keeps your favorite titles neatly arranged and easily accessible",
+          "Compact and travel ready",
+          "Durable abrasion- and water-resistant, polyester exterior, brushed velvet interior lining ",
+          "Smooth, hidden, no-snag heavy-duty zipper"
+        ],
+        "images": "/Data/Assets/productImages/magnetic3-bc16.jpg"
+      },
+      {
+        "id": 23,
+        "title": "TemperedGlass Anti-Reflective Screen Protector for Nintendo Switch 2",
+                "brand":"belkin",
+        "description": [
+          "Designed specifically for Nintendo Switch 2",
+          "Anti-Reflective screen allows for inside or outdoor use",
+          "Anti-fingerprint coating keeps screen smudge-free  ",
+          "Easy Align frame for easy, precise and bubble-free application",
+          "100% plastic-free packaging"
+        ],
+        "images": "/Data/Assets/productImages/magnetic4-47.jpg"
+      },
+      {
+        "id": 24,
+        "title": "Dual USB-C Wall Charger 65W for Nintendo Switch 2 ",
+                "brand":"belkin",
+        "description": [
+          "Optimized for Nintendo Switch 2 to ensure charge",
+          "Take with you wherever your Nintendo Switch goes",
+          "High power, compact size, efficient charging with GaN chipset",
+          "Convenient folding prongs for easy travel",
+          "100% plastic-free packaging"
+        ],
+        "images": "/Data/Assets/productImages/wallcharger-cb.jpg"
+      }
+    ]
+  },
+  {
+    "subcategory": "cables",
+    "items": [
+      {
+        "id": 25,
+        "title": "USB4 Cable, 240W + 20Gbps",
+                "brand":"belkin",
+        "description": [
+          "Long 6.6ft./2m cable built with a high-quality and durable fire-resistant material",
+          "Charge faster and power devices with up to 240W of power",
+          "High speed 20Gbps data transfer – 4x the data transfer speed of USB 3.0",
+          "4K@60Hz HDR support to stream and game in crystal clarity",
+          "Product is made with recycled plastic",
+          "100% plastic-free packaging",
+          "Long 6.6ft./2m cable built with a high-quality and durable fire-resistant material"
+        ],
+        "images": "/Data/Assets/productImages/acc-5-1.jpg"
+      },
+      {
+        "id": 26,
+        "title": "USB-C® to USB-C Cable 240W",
+                "brand":"belkin",
+        "description": [
+          "Device Type Nintendo Switch 2",
+          "Dimensions (LxWxH) 106.7 x 194.7 mm",
+          "Limited Warranty 2-year warranty ",
+          "TemperedGlass Blue Light Filter Screen Protector",
+          "Easy Align frame for easy, precise and bubble-free application   ",
+          "Anti-fingerprint coating keeps screen smudge-free"
+        ],
+        "images": "/Data/Assets/productImages/cable1-o.jpg"
+      },
+      {
+        "id": 27,
+        "title": "USB-A to USB-C Cable 15W",
+                "brand":"belkin",
+        "description": [
+          "30X more durable** than ordinary PVC cables",
+          "Tested to survive 30,000+ bends  ",
+          "Ultra-flexible silicone technology resists tangling and kinking  ",
+          "Includes a magnetic cable strap to keep things tidy",
+          "5 year warranty"
+        ],
+        "images": "/Data/Assets/productImages/cable2-4.jpg"
+      },
+      {
+        "id": 28,
+        "title": "Laptop to TV VGA Audio Video Cable",
+                "brand":"belkin",
+        "description": [
+          "Cable Type Display / audio cable ",
+          "Connector on First End 1 x 15 pin HD D-Sub (HD-15) - male, 1 x mini-phone stereo 3.5 mm - male  ",
+          "Connector on Second End 1 x 15 pin HD D-Sub (HD-15) - male, 1 x mini-phone stereo 3.5 mm - male ",
+          "Connectors 1 x 15 pin HD D-Sub (HD-15) - male, 1 x mini-phone stereo 3.5 mm - male"
+        ],
+        "images": "/Data/Assets/productImages/cable3-5d.jpg"
+      },
+      {
+        "id": 29,
+        "title": "5-Jack 3.5 mm Audio Headphone Splitter",
+                "brand":"belkin",
+        "description": [
+          "Ports 5x 3.5mm audio in/out ",
+          "Warranty and Support 1-year warranty ",
+          "Mini-DisplayPort laptops/tablets  ",
+          "Blackberry Playbook 9800",
+          "HDMI Displays"
+        ],
+        "images": "/Data/Assets/productImages/splitter.jpg"
+      },
+      {
+        "id": 30,
+        "title": "Braided USB-C to USB-C Cable 60W ",
+                "brand":"belkin",
+        "description": [
+          "Charge and sync a USB-C device from any USB-C charger or port ",
+          "Supports USB-C Power Delivery for fast charging up to 60W ",
+          "Tested to survive 30,000 bends ",
+          "Double-braided nylon exterior provides strength and durability",
+          "2-year warranty "
+        ],
+        "images": "/Data/Assets/productImages/acc-5-3.jpg"
+      }
+    ]
+  }
+]

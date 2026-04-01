@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "title": "Acer Desktop Computer",
+     "brand": "Acer",
+    "subtitle": "Desktop Computer",
+    "description": [
+      "Processor Type : Core i3",
+      "Operating System : Window 10",
+      "Brand : Acer",
+      "Hard Drive Capacity : 1 TB",
+      "Warranty : 1 Year",
+      "Memory Size : 4 GB"
+    ],
+    "images": "/Data/Assets/productImages/acer1.webp",
+    "type": "desktop"
+  },
+  {
+    "id": 2,
+    "title": "Dell Latitude 3420",
+    "brand": "Dell",
+    "subtitle": "Dell Latitude 3420",
+    "description": [
+      "Processor : Core i5",
+      "Hard Drive Size : 512 GB",
+      "RAM : 16 GB",
+      "Screen Size : 14 inches",
+      "Series : Latitude",
+      "Warranty : 3 Years",
+      "Graphic Card : INTEL IRIS XE",
+      "Dimensions : 14 INCH"
+    ],
+    "images": "/Data/Assets/productImages/dell-3470.webp",
+    "type": "desktop"
+  },
+  {
+    "id": 3,
+    "title": "Epson",
+    "brand": "EPSON",
+    "subtitle": "Epson Inkjet Printer",
+    "description": [
+      "Color Output : Color | B&W",
+      "Connectivity : Wireless (Wi-Fi)",
+      "Paper Size : A4",
+      "Usage : For Office",
+      "Printer Type : All-In-One / Multifunction",
+      "Printer Function : Print/Scan & Copy"
+    ],
+    "images": "/Data/Assets/productImages/product-2.webp",
+    "type": "printer"
+  },
+  {
+    "id": 4,
+    "title": "Commercial Hd Webcam",
+       "brand": "LOGITECH",
+    "subtitle": "Logitech B525 Commercial Hd Webcam",
+    "description": [
+      "Frame Rate : 30 fps",
+      "Resolution : 720 P",
+      "Model Name/Number : b525",
+      "Operating System Supported : Windows",
+      "Warranty : 1 Year",
+      "Built-In Micro Phone : Yes"
+    ],
+    "images": "/Data/Assets/productImages/webcam1.jpg",
+    "type": "webcam"
+  },
+  {
+    "id": 5,
+    "title": "Multimedia Keyboard",
+    "subtitle": "Zebronics ZEB KM2100 Multimedia Keyboard",
+    "brand": "Zebronics",
+    "description": [
+      "Key Numbers : 114 Keys",
+      "Model Name/Number : ZEB-KM2100",
+      "Size : Regular",
+      "Weight : 352g",
+      "Multimedia keys : 12 Keys",
+      "Product dimension (W x D x H) : 408 x 129 x 21 mm",
+      "Compatible with Windows : XP/Vista/7/8/10",
+      "Interface : USB"
+    ],
+    "images": "/Data/Assets/productImages/key1.webp",
+    "type": "keyboard"
+  },
+  {
+    "id": 6,
+    "title": "HP Z3700 Wireless Mouse",
+    "brand":"HP",
+    "subtitle": "HP Z3700 Wireless Mouse",
+    "description": [
+      "Model Name/Number : Z3700",
+      "Brand : HP",
+      "Mouse Type : Wireless",
+      "Color : Silver",
+      "Dimensions : 101 x 60 x 25.3 mm",
+      "Product dimension (W x D x H) : 408 x 129 x 21 mm",
+      "Weight : 0.5Kg",
+      "Material : Plastic",
+      "No Of Cells Battery : Single",
+      "Family Brand : Z"
+    ],
+    "images": "/Data/Assets/productImages/mouse1.webp",
+    "type": "mouse"
+  }
+]
